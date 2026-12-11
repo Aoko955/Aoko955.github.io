@@ -86,7 +86,7 @@ redirect_from:
   </td>
   <td class="pub-detail">
     <p class="pub-title-line"><b>StripeAttn: Continuous Temporal Stripes for Training-Free Sparse Attention in Joint Audio-Video Generation</b></p>
-    <p class="pub-authors">Qirui Chen, <b>Lunjie Zhu</b>, <a href="https://scholar.google.com/citations?user=ueArr5YAAAAJ&amp;hl=en" target="_blank" rel="noopener">Yumeng Zhang</a>, <a href="https://eejzhang.people.ust.hk/" target="_blank" rel="noopener">Jun Zhang</a></p>
+    <p class="pub-authors"><a href="https://openreview.net/profile?id=%7EQirui_Chen3" target="_blank" rel="noopener">Qirui Chen</a><sup>*</sup>, <b>Lunjie Zhu</b><sup>*</sup>, <a href="https://scholar.google.com/citations?user=ueArr5YAAAAJ&amp;hl=en" target="_blank" rel="noopener">Yumeng Zhang</a>, <a href="https://eejzhang.people.ust.hk/" target="_blank" rel="noopener">Jun Zhang</a></p>
     <p class="pub-links-line">
       [<a href="https://arxiv.org/abs/2612.12344" target="_blank" rel="noopener">paper</a>]
     </p>
