@@ -497,6 +497,7 @@ button:focus-visible,
 .pub-detail p { margin: 0 0 0.35rem; }
 .pub-title-line b { color: var(--ink); font-size: 0.98rem; line-height: 1.32; }
 .pub-authors b { color: var(--ink); font-weight: 700; }
+.pub-authors sup { font-size: 0.95em; font-weight: 700; line-height: 0; }
 .pub-authors a {
   color: var(--accent);
   font-weight: 650;
