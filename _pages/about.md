@@ -23,6 +23,7 @@ redirect_from:
 # News
 
 <div class="news-box" markdown="1">
+- *2026.12*: &nbsp;Our paper <strong>StripeAttn</strong> is released.
 - *2026.10*: &nbsp;Join <strong>ByteDance</strong> as a research intern.
 - *2026.10*: &nbsp;Our paper <strong>RIGen</strong> is released.
 - *2026.09*: &nbsp;Our papers <strong>Salt++</strong> and <strong>Radia</strong> are released.
@@ -74,6 +75,20 @@ redirect_from:
       [<a href="https://arxiv.org/abs/2608.13602" target="_blank" rel="noopener">paper</a>]
       [<a href="https://github.com/Aoko955/Omni-LiveAvatar" target="_blank" rel="noopener">code</a>]
       <a class="pub-stars" target="_blank" rel="noopener" href="https://github.com/Aoko955/Omni-LiveAvatar"><img alt="GitHub stars" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Frepos%2FAoko955%2FOmni-LiveAvatar&amp;query=%24.stargazers_count&amp;style=social&amp;logo=github&amp;label=Stars"></a>
+    </p>
+  </td>
+</tr>
+<tr class="pub-spacer"><td colspan="2"></td></tr>
+
+<tr class="pub-row">
+  <td class="pub-thumb">
+    <img src="images/indexpics/2026_stripeattn.svg?v={{ site.time | date: '%s' }}" width="285" alt="StripeAttn framework overview" loading="lazy" decoding="async">
+  </td>
+  <td class="pub-detail">
+    <p class="pub-title-line"><b>StripeAttn: Continuous Temporal Stripes for Training-Free Sparse Attention in Joint Audio-Video Generation</b></p>
+    <p class="pub-authors">Qirui Chen, <b>Lunjie Zhu</b>, <a href="https://scholar.google.com/citations?user=ueArr5YAAAAJ&amp;hl=en" target="_blank" rel="noopener">Yumeng Zhang</a>, <a href="https://eejzhang.people.ust.hk/" target="_blank" rel="noopener">Jun Zhang</a></p>
+    <p class="pub-links-line">
+      [<a href="https://arxiv.org/abs/2612.12344" target="_blank" rel="noopener">paper</a>]
     </p>
   </td>
 </tr>
