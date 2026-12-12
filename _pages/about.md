@@ -24,6 +24,7 @@ redirect_from:
 
 <div class="news-box" markdown="1">
 - *2026.12*: &nbsp;Our paper <strong>StripeAttn</strong> is released.
+- *2026.12*: &nbsp;Our paper <strong>GeoBayes-CR</strong> is released.
 - *2026.10*: &nbsp;Join <strong>ByteDance</strong> as a research intern.
 - *2026.10*: &nbsp;Our paper <strong>RIGen</strong> is released.
 - *2026.09*: &nbsp;Our papers <strong>Salt++</strong> and <strong>Radia</strong> are released.
@@ -164,6 +165,21 @@ redirect_from:
     <p class="pub-title-line"><b>VLMQ: Efficient Post-Training Quantization for Large Vision-Language Models via Hessian Augmentation</b></p>
     <p class="pub-authors"><a href="https://yufeixue.tech/" target="_blank" rel="noopener">Yufei Xue</a>, <a href="https://harahan.github.io/" target="_blank" rel="noopener">Yushi Huang</a>, <b>Lunjie Zhu</b>, <a href="https://shaojiawei07.github.io/" target="_blank" rel="noopener">Jiawei Shao</a>, <a href="https://eejzhang.people.ust.hk/" target="_blank" rel="noopener">Jun Zhang</a></p>
     <p class="pub-links-line">[<a href="https://arxiv.org/abs/2508.03351" target="_blank" rel="noopener">paper</a>]</p>
+  </td>
+</tr>
+
+<tr class="pub-spacer"><td colspan="2"></td></tr>
+
+<tr class="pub-row">
+  <td class="pub-thumb">
+    <img src="images/indexpics/2026_geobayes_cr.png?v={{ site.time | date: '%s' }}" width="285" alt="GeoBayes-CR framework overview" loading="lazy" decoding="async">
+  </td>
+  <td class="pub-detail">
+    <p class="pub-title-line"><b>Phases Shift, Geometry Persists: Learning Multipath Priors for High-Mobility Channel Recovery</b></p>
+    <p class="pub-authors"><a href="https://scholar.google.com/citations?user=ueArr5YAAAAJ&amp;hl=en" target="_blank" rel="noopener">Yumeng Zhang</a>, <a href="https://scholar.google.com/citations?user=WN7-Mz4AAAAJ&amp;hl=zh-CN" target="_blank" rel="noopener">Jiajia Guo</a>, <a href="https://ieeexplore.ieee.org/author/37086588897" target="_blank" rel="noopener">Wangqian Chen</a>, <b>Lunjie Zhu</b>, <a href="https://scholar.google.com/citations?user=xGkd6qwAAAAJ&amp;hl=en" target="_blank" rel="noopener">Shi Jin</a>, <a href="https://eejzhang.people.ust.hk/" target="_blank" rel="noopener">Jun Zhang</a></p>
+    <p class="pub-links-line">
+      [<a href="https://arxiv.org/abs/2612.09693" target="_blank" rel="noopener">paper</a>]
+    </p>
   </td>
 </tr>
 
