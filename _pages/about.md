@@ -23,7 +23,7 @@ redirect_from:
 # News
 
 <div class="news-box" markdown="1">
-- *2026.12*: &nbsp;🎉 Our papers <strong>Radian</strong> and <strong>RIGen</strong> have been accepted at <strong>ICLR 2027</strong>.
+- *2026.12*: &nbsp;🎉 Our papers <strong>Radian</strong> and <strong>RIGen</strong> are accepted by <strong>ICLR 2027</strong>! Congrats to Fangyu and Mengfei!
 - *2026.12*: &nbsp;Our paper <strong>Beyond-the-Window</strong> is released.
 - *2026.12*: &nbsp;Our paper <strong>StripeAttn</strong> is released.
 - *2026.12*: &nbsp;Our paper <strong>GeoBayes-CR</strong> is released.
@@ -45,6 +45,24 @@ redirect_from:
 <tbody>
 
 <tr class="pub-cat"><td colspan="2"><b>/*Conference*/</b></td></tr>
+<tr class="pub-spacer"><td colspan="2"></td></tr>
+
+<tr class="pub-row">
+  <td class="pub-thumb">
+    <img src="images/indexpics/flash_vaed.png?v={{ site.time | date: '%s' }}" width="285" alt="Flash-VAED" loading="lazy" decoding="async">
+  </td>
+  <td class="pub-detail">
+    <p class="pub-title-line"><b>Flash-VAED: Plug-and-Play VAE Decoders for Efficient Video Generation</b></p>
+    <p class="pub-authors"><b>Lunjie Zhu</b>, <a href="https://harahan.github.io/" target="_blank" rel="noopener">Yushi Huang</a>, <a href="https://xingtongge.github.io/" target="_blank" rel="noopener">Xingtong Ge</a>, <a href="https://yufeixue.tech/" target="_blank" rel="noopener">Yufei Xue</a>, <a href="https://www.liuzhening.top/" target="_blank" rel="noopener">Zhening Liu</a>, <a href="https://scholar.google.com/citations?user=ueArr5YAAAAJ&amp;hl=en" target="_blank" rel="noopener">Yumeng Zhang</a>, <a href="https://zhlinup.github.io/" target="_blank" rel="noopener">Zehong Lin</a>, <a href="https://eejzhang.people.ust.hk/" target="_blank" rel="noopener">Jun Zhang</a></p>
+    <p class="pub-venue"><em>International Conference on Machine Learning (<b>ICML</b>), 2026</em></p>
+    <p class="pub-links-line">
+      [<a href="https://arxiv.org/abs/2602.19161" target="_blank" rel="noopener">paper</a>]
+      [<a href="https://github.com/Aoko955/Flash-VAED" target="_blank" rel="noopener">code</a>]
+      [<a href="https://huggingface.co/Aoko955/Flash-VAED" target="_blank" rel="noopener">models</a>]
+      <a class="pub-stars" target="_blank" rel="noopener" href="https://github.com/Aoko955/Flash-VAED"><img alt="GitHub stars" src="https://img.shields.io/github/stars/Aoko955/Flash-VAED?style=social"></a>
+    </p>
+  </td>
+</tr>
 <tr class="pub-spacer"><td colspan="2"></td></tr>
 
 <tr class="pub-row">
@@ -74,24 +92,6 @@ redirect_from:
       [<a href="https://github.com/murphylmf/RIGen" target="_blank" rel="noopener">code</a>]
       [<a href="https://huggingface.co/Murphyyyy/RIGen" target="_blank" rel="noopener">models</a>]
       <a class="pub-stars" target="_blank" rel="noopener" href="https://github.com/murphylmf/RIGen"><img alt="GitHub stars" src="https://img.shields.io/github/stars/murphylmf/RIGen?style=social"></a>
-    </p>
-  </td>
-</tr>
-<tr class="pub-spacer"><td colspan="2"></td></tr>
-
-<tr class="pub-row">
-  <td class="pub-thumb">
-    <img src="images/indexpics/flash_vaed.png?v={{ site.time | date: '%s' }}" width="285" alt="Flash-VAED" loading="lazy" decoding="async">
-  </td>
-  <td class="pub-detail">
-    <p class="pub-title-line"><b>Flash-VAED: Plug-and-Play VAE Decoders for Efficient Video Generation</b></p>
-    <p class="pub-authors"><b>Lunjie Zhu</b>, <a href="https://harahan.github.io/" target="_blank" rel="noopener">Yushi Huang</a>, <a href="https://xingtongge.github.io/" target="_blank" rel="noopener">Xingtong Ge</a>, <a href="https://yufeixue.tech/" target="_blank" rel="noopener">Yufei Xue</a>, <a href="https://www.liuzhening.top/" target="_blank" rel="noopener">Zhening Liu</a>, <a href="https://scholar.google.com/citations?user=ueArr5YAAAAJ&amp;hl=en" target="_blank" rel="noopener">Yumeng Zhang</a>, <a href="https://zhlinup.github.io/" target="_blank" rel="noopener">Zehong Lin</a>, <a href="https://eejzhang.people.ust.hk/" target="_blank" rel="noopener">Jun Zhang</a></p>
-    <p class="pub-venue"><em>International Conference on Machine Learning (<b>ICML</b>), 2026</em></p>
-    <p class="pub-links-line">
-      [<a href="https://arxiv.org/abs/2602.19161" target="_blank" rel="noopener">paper</a>]
-      [<a href="https://github.com/Aoko955/Flash-VAED" target="_blank" rel="noopener">code</a>]
-      [<a href="https://huggingface.co/Aoko955/Flash-VAED" target="_blank" rel="noopener">models</a>]
-      <a class="pub-stars" target="_blank" rel="noopener" href="https://github.com/Aoko955/Flash-VAED"><img alt="GitHub stars" src="https://img.shields.io/github/stars/Aoko955/Flash-VAED?style=social"></a>
     </p>
   </td>
 </tr>
