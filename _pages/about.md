@@ -23,6 +23,7 @@ redirect_from:
 # News
 
 <div class="news-box" markdown="1">
+- *2026.12*: &nbsp;🎉 Our papers <strong>Radian</strong> and <strong>RIGen</strong> have been accepted at <strong>ICLR 2027</strong>.
 - *2026.12*: &nbsp;Our paper <strong>Beyond-the-Window</strong> is released.
 - *2026.12*: &nbsp;Our paper <strong>StripeAttn</strong> is released.
 - *2026.12*: &nbsp;Our paper <strong>GeoBayes-CR</strong> is released.
@@ -44,6 +45,38 @@ redirect_from:
 <tbody>
 
 <tr class="pub-cat"><td colspan="2"><b>/*Conference*/</b></td></tr>
+<tr class="pub-spacer"><td colspan="2"></td></tr>
+
+<tr class="pub-row">
+  <td class="pub-thumb">
+    <img src="images/indexpics/2026_rad.png?v={{ site.time | date: '%s' }}" width="285" alt="RAD" loading="lazy" decoding="async">
+  </td>
+  <td class="pub-detail">
+    <p class="pub-title-line"><b>Enhancing Autoregressive Video Generation via Representation Adversarial Distillation</b></p>
+    <p class="pub-authors"><a href="https://github.com/rslinfy" target="_blank" rel="noopener">Fangyu Lin</a>, <a href="https://xingtongge.github.io/" target="_blank" rel="noopener">Xingtong Ge</a>, <b>Lunjie Zhu</b>, <a href="https://zhangyi-3.github.io/" target="_blank" rel="noopener">Yi Zhang</a>, <a href="https://www.liuzhening.top/" target="_blank" rel="noopener">Zhening Liu</a>, <a href="https://tianhang-wang.github.io/" target="_blank" rel="noopener">Tianhang Wang</a>, <a href="https://murphylmf.github.io/" target="_blank" rel="noopener">Mengfei Li</a>, <a href="https://scholar.google.com/citations?user=ueArr5YAAAAJ&amp;hl=en" target="_blank" rel="noopener">Yumeng Zhang</a>, <a href="https://scholar.google.com/citations?user=Bd3v08QAAAAJ&amp;hl=zh-CN" target="_blank" rel="noopener">Guanglu Song</a>, <a href="https://scholar.google.com/citations?user=Lzb6A1sAAAAJ&amp;hl=zh-CN" target="_blank" rel="noopener">Yu Liu</a>, <a href="https://eejzhang.people.ust.hk/" target="_blank" rel="noopener">Jun Zhang</a></p>
+    <p class="pub-venue"><em>International Conference on Learning Representations (<b>ICLR</b>), 2027</em></p>
+    <p class="pub-links-line">[<a href="https://arxiv.org/abs/2609.40037" target="_blank" rel="noopener">paper</a>]</p>
+  </td>
+</tr>
+<tr class="pub-spacer"><td colspan="2"></td></tr>
+
+<tr class="pub-row">
+  <td class="pub-thumb">
+    <img src="images/indexpics/2026_rigen.jpg?v={{ site.time | date: '%s' }}" width="285" alt="RIGen overview" loading="lazy" decoding="async">
+  </td>
+  <td class="pub-detail">
+    <p class="pub-title-line"><b>RIGen: Beyond Action Following with Reciprocal Interaction in Generative Gameplay</b></p>
+    <p class="pub-authors"><a href="https://murphylmf.github.io/" target="_blank" rel="noopener">Mengfei Li</a>, <a href="https://zhangyi-3.github.io/" target="_blank" rel="noopener">Yi Zhang</a>, <a href="https://xingtongge.github.io/" target="_blank" rel="noopener">Xingtong Ge</a>, <b>Lunjie Zhu</b>, <a href="https://github.com/rslinfy" target="_blank" rel="noopener">Fangyu Lin</a>, <a href="https://scholar.google.com/citations?hl=zh-CN&amp;user=8eTLCkwAAAAJ&amp;view_op=list_works&amp;sortby=pubdate" target="_blank" rel="noopener">Peng Li</a>, <a href="https://scholar.google.com/citations?user=Bd3v08QAAAAJ&amp;hl=zh-CN" target="_blank" rel="noopener">Guanglu Song</a>, <a href="https://scholar.google.com/citations?user=Lzb6A1sAAAAJ&amp;hl=zh-CN" target="_blank" rel="noopener">Yu Liu</a>, <a href="https://scholar.google.com/citations?user=77lSoywAAAAJ&amp;hl=en" target="_blank" rel="noopener">Wei Xue</a>, <a href="https://scholar.google.com/citations?user=g20Q12MAAAAJ&amp;hl=en" target="_blank" rel="noopener">Wenhan Luo</a>, <a href="https://scholar.google.com/citations?user=-0q6cIYAAAAJ&amp;hl=zh-CN" target="_blank" rel="noopener">Yike Guo</a></p>
+    <p class="pub-venue"><em>International Conference on Learning Representations (<b>ICLR</b>), 2027</em></p>
+    <p class="pub-links-line">
+      [<a href="https://arxiv.org/abs/2610.20811" target="_blank" rel="noopener">paper</a>]
+      [<a href="https://murphylmf.github.io/RIGen/" target="_blank" rel="noopener">project</a>]
+      [<a href="https://github.com/murphylmf/RIGen" target="_blank" rel="noopener">code</a>]
+      [<a href="https://huggingface.co/Murphyyyy/RIGen" target="_blank" rel="noopener">models</a>]
+      <a class="pub-stars" target="_blank" rel="noopener" href="https://github.com/murphylmf/RIGen"><img alt="GitHub stars" src="https://img.shields.io/github/stars/murphylmf/RIGen?style=social"></a>
+    </p>
+  </td>
+</tr>
 <tr class="pub-spacer"><td colspan="2"></td></tr>
 
 <tr class="pub-row">
@@ -116,24 +149,6 @@ redirect_from:
 
 <tr class="pub-row">
   <td class="pub-thumb">
-    <img src="images/indexpics/2026_rigen.jpg?v={{ site.time | date: '%s' }}" width="285" alt="RIGen overview" loading="lazy" decoding="async">
-  </td>
-  <td class="pub-detail">
-    <p class="pub-title-line"><b>RIGen: Beyond Action Following with Reciprocal Interaction in Generative Gameplay</b></p>
-    <p class="pub-authors"><a href="https://murphylmf.github.io/" target="_blank" rel="noopener">Mengfei Li</a>, <a href="https://zhangyi-3.github.io/" target="_blank" rel="noopener">Yi Zhang</a>, <a href="https://xingtongge.github.io/" target="_blank" rel="noopener">Xingtong Ge</a>, <b>Lunjie Zhu</b>, <a href="https://github.com/rslinfy" target="_blank" rel="noopener">Fangyu Lin</a>, <a href="https://scholar.google.com/citations?hl=zh-CN&amp;user=8eTLCkwAAAAJ&amp;view_op=list_works&amp;sortby=pubdate" target="_blank" rel="noopener">Peng Li</a>, <a href="https://scholar.google.com/citations?user=Bd3v08QAAAAJ&amp;hl=zh-CN" target="_blank" rel="noopener">Guanglu Song</a>, <a href="https://scholar.google.com/citations?user=Lzb6A1sAAAAJ&amp;hl=zh-CN" target="_blank" rel="noopener">Yu Liu</a>, <a href="https://scholar.google.com/citations?user=77lSoywAAAAJ&amp;hl=en" target="_blank" rel="noopener">Wei Xue</a>, <a href="https://scholar.google.com/citations?user=g20Q12MAAAAJ&amp;hl=en" target="_blank" rel="noopener">Wenhan Luo</a>, <a href="https://scholar.google.com/citations?user=-0q6cIYAAAAJ&amp;hl=zh-CN" target="_blank" rel="noopener">Yike Guo</a></p>
-    <p class="pub-links-line">
-      [<a href="https://arxiv.org/abs/2610.20811" target="_blank" rel="noopener">paper</a>]
-      [<a href="https://murphylmf.github.io/RIGen/" target="_blank" rel="noopener">project</a>]
-      [<a href="https://github.com/murphylmf/RIGen" target="_blank" rel="noopener">code</a>]
-      [<a href="https://huggingface.co/Murphyyyy/RIGen" target="_blank" rel="noopener">models</a>]
-      <a class="pub-stars" target="_blank" rel="noopener" href="https://github.com/murphylmf/RIGen"><img alt="GitHub stars" src="https://img.shields.io/github/stars/murphylmf/RIGen?style=social"></a>
-    </p>
-  </td>
-</tr>
-<tr class="pub-spacer"><td colspan="2"></td></tr>
-
-<tr class="pub-row">
-  <td class="pub-thumb">
     <img src="images/indexpics/2026_saltpp.png?v={{ site.time | date: '%s' }}" width="285" alt="Salt++" loading="lazy" decoding="async">
   </td>
   <td class="pub-detail">
@@ -144,18 +159,6 @@ redirect_from:
       [<a href="https://github.com/XingtongGe/Saltpp" target="_blank" rel="noopener">code</a>]
       <a class="pub-stars" target="_blank" rel="noopener" href="https://github.com/XingtongGe/Saltpp"><img alt="GitHub stars" src="https://img.shields.io/github/stars/XingtongGe/Saltpp?style=social"></a>
     </p>
-  </td>
-</tr>
-<tr class="pub-spacer"><td colspan="2"></td></tr>
-
-<tr class="pub-row">
-  <td class="pub-thumb">
-    <img src="images/indexpics/2026_rad.png?v={{ site.time | date: '%s' }}" width="285" alt="RAD" loading="lazy" decoding="async">
-  </td>
-  <td class="pub-detail">
-    <p class="pub-title-line"><b>Enhancing Autoregressive Video Generation via Representation Adversarial Distillation</b></p>
-    <p class="pub-authors"><a href="https://github.com/rslinfy" target="_blank" rel="noopener">Fangyu Lin</a>, <a href="https://xingtongge.github.io/" target="_blank" rel="noopener">Xingtong Ge</a>, <b>Lunjie Zhu</b>, <a href="https://zhangyi-3.github.io/" target="_blank" rel="noopener">Yi Zhang</a>, <a href="https://www.liuzhening.top/" target="_blank" rel="noopener">Zhening Liu</a>, <a href="https://tianhang-wang.github.io/" target="_blank" rel="noopener">Tianhang Wang</a>, <a href="https://murphylmf.github.io/" target="_blank" rel="noopener">Mengfei Li</a>, <a href="https://scholar.google.com/citations?user=ueArr5YAAAAJ&amp;hl=en" target="_blank" rel="noopener">Yumeng Zhang</a>, <a href="https://scholar.google.com/citations?user=Bd3v08QAAAAJ&amp;hl=zh-CN" target="_blank" rel="noopener">Guanglu Song</a>, <a href="https://scholar.google.com/citations?user=Lzb6A1sAAAAJ&amp;hl=zh-CN" target="_blank" rel="noopener">Yu Liu</a>, <a href="https://eejzhang.people.ust.hk/" target="_blank" rel="noopener">Jun Zhang</a></p>
-    <p class="pub-links-line">[<a href="https://arxiv.org/abs/2609.40037" target="_blank" rel="noopener">paper</a>]</p>
   </td>
 </tr>
 <tr class="pub-spacer"><td colspan="2"></td></tr>
