@@ -28,7 +28,7 @@ redirect_from:
 - *2026.12*: &nbsp;Our paper <strong>GeoBayes-CR</strong> is released.
 - *2026.10*: &nbsp;Join <strong>ByteDance</strong> as a research intern.
 - *2026.10*: &nbsp;Our paper <strong>RIGen</strong> is released.
-- *2026.09*: &nbsp;Our papers <strong>Salt++</strong> and <strong>Radia</strong> are released.
+- *2026.09*: &nbsp;Our papers <strong>Salt++</strong> and <strong>Radian</strong> are released.
 - *2026.08*: &nbsp;Our paper <strong>Omni-LiveAvatar</strong> is released.
 - *2026.05*: &nbsp;🎉 Our <strong>Flash-VAED</strong> is accepted by <strong>ICML 2026</strong>.
 - *2026.04*: &nbsp;Join <strong>Vivix AI</strong> as research intern.
