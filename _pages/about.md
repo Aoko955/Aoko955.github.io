@@ -23,6 +23,7 @@ redirect_from:
 # News
 
 <div class="news-box" markdown="1">
+- *2026.12*: &nbsp;Our paper <strong>Beyond-the-Window</strong> is released.
 - *2026.12*: &nbsp;Our paper <strong>StripeAttn</strong> is released.
 - *2026.12*: &nbsp;Our paper <strong>GeoBayes-CR</strong> is released.
 - *2026.10*: &nbsp;Join <strong>ByteDance</strong> as a research intern.
@@ -76,6 +77,24 @@ redirect_from:
       [<a href="https://arxiv.org/abs/2608.13602" target="_blank" rel="noopener">paper</a>]
       [<a href="https://github.com/Aoko955/Omni-LiveAvatar" target="_blank" rel="noopener">code</a>]
       <a class="pub-stars" target="_blank" rel="noopener" href="https://github.com/Aoko955/Omni-LiveAvatar"><img alt="GitHub stars" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Frepos%2FAoko955%2FOmni-LiveAvatar&amp;query=%24.stargazers_count&amp;style=social&amp;logo=github&amp;label=Stars"></a>
+    </p>
+  </td>
+</tr>
+<tr class="pub-spacer"><td colspan="2"></td></tr>
+
+<tr class="pub-row">
+  <td class="pub-thumb">
+    <img src="images/indexpics/2026_beyond_the_window.png?v={{ site.time | date: '%s' }}" width="285" alt="Beyond-the-Window state memory framework" loading="lazy" decoding="async">
+  </td>
+  <td class="pub-detail">
+    <p class="pub-title-line"><b>Beyond-the-Window: Learning State Memory for Long-Horizon Streaming and Interactive Video Generation</b></p>
+    <p class="pub-authors"><a href="https://scholar.google.com/citations?user=ij_a-FMAAAAJ&amp;hl=zh-CN" target="_blank" rel="noopener">Hongze Chen</a><sup>*</sup>, <b>Lunjie Zhu</b><sup>*</sup>, <a href="https://xingtongge.github.io/" target="_blank" rel="noopener">Xingtong Ge</a>, <a href="https://scholar.google.com/citations?user=o41-Nj8AAAAJ&amp;hl=zh-TW" target="_blank" rel="noopener">Runze Zhang</a>, <a href="https://scholar.google.com/citations?user=Ec6QLl0AAAAJ&amp;hl=en" target="_blank" rel="noopener">Weikai Chen</a>, <a href="https://scholar.google.com/citations?user=Xl1F6CAAAAAJ&amp;hl=zh-CN" target="_blank" rel="noopener">Keyang Luo</a>, <a href="https://openreview.net/profile?id=~Yingda_Yin1" target="_blank" rel="noopener">Yingda Yin</a>, <a href="https://scholar.google.com/citations?user=2Z1GJ50AAAAJ&amp;hl=en" target="_blank" rel="noopener">Xin Wang</a>, <a href="https://eejzhang.people.ust.hk/" target="_blank" rel="noopener">Jun Zhang</a></p>
+    <p class="pub-links-line">
+      [<a href="https://arxiv.org/abs/2612.25314" target="_blank" rel="noopener">paper</a>]
+      [<a href="https://stopaimme.github.io/Beyond-the-Window/" target="_blank" rel="noopener">project</a>]
+      [<a href="https://github.com/stopaimme/Beyond-the-Window" target="_blank" rel="noopener">code</a>]
+      [<a href="https://huggingface.co/BackRabb1t/Beyond-the-Window" target="_blank" rel="noopener">models</a>]
+      <a class="pub-stars" target="_blank" rel="noopener" href="https://github.com/stopaimme/Beyond-the-Window"><img alt="GitHub stars" src="https://img.shields.io/github/stars/stopaimme/Beyond-the-Window?style=social"></a>
     </p>
   </td>
 </tr>
